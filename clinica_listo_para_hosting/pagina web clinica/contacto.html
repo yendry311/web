@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - FUNDACOSIXXI</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-container">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 100 100" class="logo-svg">
+                            <rect x="40" y="10" width="20" height="80" fill="currentColor"/>
+                            <rect x="10" y="40" width="80" height="20" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h1 class="titulo-logo">FUNDACOSIXXI</h1>
+                </div>
+            </div>
+            <ul class="menu">
+                <li><a href="index.html" class="nav-btn">🏠 Inicio</a></li>
+                <li><a href="sobre-nosotros.html" class="nav-btn">ℹ️ Sobre Nosotros</a></li>
+                <li><a href="servicios.html" class="nav-btn">💼 Servicios</a></li>
+                <li><a href="contacto.html" class="activo nav-btn">📞 Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header de página -->
+    <section class="header-pagina">
+        <div class="container">
+            <h1>Contacto</h1>
+            <p>Ponte en contacto con nosotros hoy mismo</p>
+        </div>
+    </section>
+
+    <!-- Contenido principal -->
+    <section class="contenido-pagina">
+        <div class="container">
+            <div class="grid-contacto">
+                <!-- Información de contacto -->
+                <div class="info-contacto">
+                    <h2>Información de Contacto</h2>
+                    
+                    <div class="item-contacto">
+                        <h3>📞 Teléfono</h3>
+                        <p><strong>Principal:</strong> (809) 701-4000</p>
+                        <p><strong>Secundario:</strong> (829) 689-0066</p>
+                        <p><strong>WhatsApp:</strong> (809) 701-4000</p>
+                    </div>
+
+                    <div class="item-contacto">
+                        <h3>📧 Email - Consultas Generales</h3>
+                        <p><strong>Info General:</strong> info@fundacosixxi.com</p>
+                    </div>
+
+                    <div class="item-contacto">
+                        <h3>💼 Email - Reclutamiento</h3>
+                        <p><strong>Reclutamiento General:</strong> reclutamientofundacosi@gmail.com</p>
+                        <p><strong>Profesionales/Médicos:</strong> fundacosireclutamientoxxi@gmail.com</p>
+                        <p><strong>Recursos Humanos:</strong> rrhhfundacosi@gmail.com</p>
+                    </div>
+
+                    <div class="item-contacto">
+                        <h3>📍 Dirección</h3>
+                        <p><strong>Ubicación Principal:</strong> Calle Principal (Los Viajes) #4<br>
+                        Los Guaricanos, Santo Domingo Norte</p>
+                        <p><strong>Ubicación Secundaria:</strong> Avenida Ida Koenig<br>
+                        Santo Domingo</p>
+                    </div>
+
+                    <div class="item-contacto">
+                        <h3>🕐 Horario de Atención</h3>
+                        <p><strong>Lunes a Viernes:</strong> 6:00 AM - 5:00 PM</p>
+                        <p><strong>Sábado:</strong> 7:00 AM - 12:00 PM</p>
+                        <p><strong>Domingo:</strong> Cerrado</p>
+                        <p><em>Atienden por orden de llegada</em></p>
+                    </div>
+
+                    <div class="item-contacto">
+                        <h3>🌐 Redes Sociales</h3>
+                        <p>
+                            <a href="#" class="social-link">Facebook</a> | 
+                            <a href="https://www.instagram.com/cpnafundacosi21" target="_blank" class="social-link">@cpnafundacosi21</a> | 
+                            <a href="#" class="social-link">Twitter</a>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Formulario de contacto -->
+                <div class="formulario-contacto">
+                    <h2>Envíanos un Mensaje</h2>
+                    <form id="formContacto" method="POST" action="enviar-formulario.php">
+                        <div class="grupo-formulario">
+                            <label for="nombre">Nombre Completo *</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+
+                        <div class="grupo-formulario">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="grupo-formulario">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono">
+                        </div>
+
+                        <div class="grupo-formulario">
+                            <label for="asunto">Asunto *</label>
+                            <input type="text" id="asunto" name="asunto" required>
+                        </div>
+
+                        <div class="grupo-formulario">
+                            <label for="mensaje">Mensaje *</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                        </div>
+
+                        <div class="grupo-formulario">
+                            <label for="tipo">Tipo de Consulta *</label>
+                            <select id="tipo" name="tipo" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="cita">Agendar Cita</option>
+                                <option value="informacion">Información General</option>
+                                <option value="emergencia">Emergencia</option>
+                                <option value="sugerencia">Sugerencia o Reclamo</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn-principal">Enviar Mensaje</button>
+                    </form>
+                    <p id="mensajeExito" style="display:none; color:green; margin-top:10px;">Mensaje enviado correctamente. Te responderemos pronto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mapa -->
+    <section class="mapa-contacto">
+        <div class="container">
+            <h2>Ubicación</h2>
+            <div class="contenedor-mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3760.8899999999!2d-69.9999!3d18.4999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eb1d0d0d0d0d0d1%3A0x0!2sFUNDACOSIXXI!5e0!3m2!1ses!2sdo!4v1234567890" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-contenido">
+                <div class="footer-seccion">
+                    <h4>FUNDACOSIXXI</h4>
+                    <p>Unidad de Atención Primaria</p>
+                </div>
+                <div class="footer-seccion">
+                    <h4>Horario</h4>
+                    <p>Lunes a Viernes: 8:00 AM - 6:00 PM<br>
+                    Sábado: 8:00 AM - 2:00 PM<br>
+                    Domingo: Cerrado</p>
+                </div>
+                <div class="footer-seccion">
+                    <h4>Contacto</h4>
+                    <p>Teléfono: (809) 701-4000<br>
+                    Email: info@fundacosixxi.com<br>
+                    Dirección: Avenida Ida Koenig, Guaricano, Santo Domingo Norte</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FUNDACOSIXXI - Unidad de Atención Primaria. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

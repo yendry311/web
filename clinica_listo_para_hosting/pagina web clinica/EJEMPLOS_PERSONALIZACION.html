@@ -1,0 +1,347 @@
+<!-- 
+╔═══════════════════════════════════════════════════════════════════════╗
+║  EJEMPLOS DE PERSONALIZACIÓN - CLÍNICA SALUD                         ║
+║  Aquí encontrarás ejemplos listos para copiar y pegar                 ║
+╚═══════════════════════════════════════════════════════════════════════╝
+-->
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- 1. AGREGAR NUEVO SERVICIO (Para servicios.html)                    -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+EJEMPLO DE NUEVO SERVICIO:
+
+<div class="servicio-detalle">
+    <div class="icono-grande">🧬</div>
+    <h2>Laboratorio Genético</h2>
+    <p>Análisis genéticos avanzados para diagnóstico temprano.</p>
+    <p><strong>Servicios:</strong> Pruebas genéticas, asesoramiento genético, análisis de ADN</p>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- 2. AGREGAR NUEVO PLAN DE PRECIOS (Para servicios.html)             -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+EJEMPLO DE NUEVO PLAN:
+
+<div class="plan">
+    <h3>Plan Corporativo</h3>
+    <p class="precio">$500/mes</p>
+    <ul>
+        <li>Hasta 10 empleados</li>
+        <li>Consultas ilimitadas</li>
+        <li>Chequeos anuales gratis</li>
+        <li>Descuento 35% en servicios</li>
+        <li>Servicio a domicilio incluido</li>
+    </ul>
+    <button class="btn-plan">Seleccionar Plan</button>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- 3. CAMBIAR COLORES - EJEMPLOS                                       -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+BUSCAR Y REEMPLAZAR EN css/estilos.css:
+
+TEMA VERDE MÉDICO:
+#667eea → #27ae60
+#764ba2 → #229954
+#ff6b6b → #16a085
+#ff5252 → #138d75
+
+TEMA ROJO CLÍNICA:
+#667eea → #e74c3c
+#764ba2 → #c0392b
+#ff6b6b → #e74c3c
+#ff5252 → #c0392b
+
+TEMA AZUL PROFESIONAL:
+#667eea → #3498db
+#764ba2 → #2980b9
+#ff6b6b → #2980b9
+#ff5252 → #1f618d
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- 4. CAMBIAR INFORMACIÓN - BUSCAR Y REEMPLAZAR                        -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+EN TODOS LOS ARCHIVOS HTML:
+
+Buscar                      →  Reemplazar con
+────────────────────────────────────────────────────────
+Clínica Salud              →  Mi Clínica
+info@clinicasalud.com      →  contacto@miclínica.com
++1 234 567 8900            →  +54 911 1234-5678
++1 234 567 8911            →  +54 911 1234-5679
+Calle Principal 123        →  Avenida Mi Clínica 456
+Ciudad, Estado 78901       →  Buenos Aires, Argentina
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- 5. AGREGAR TESTIMONIOS (Nuevo HTML)                                 -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+CREAR ARCHIVO: testimonios.html
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonios - Mi Clínica</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <nav class="navbar"><!-- Copiar de index.html --></nav>
+    
+    <section class="header-pagina">
+        <div class="container">
+            <h1>Testimonios de Pacientes</h1>
+            <p>Lee lo que nuestros pacientes dicen de nosotros</p>
+        </div>
+    </section>
+
+    <section class="contenido-pagina">
+        <div class="container">
+            <div class="grid-testimonios">
+                <div class="tarjeta-servicio">
+                    <p>⭐⭐⭐⭐⭐</p>
+                    <p>"Excelente atención, muy profesionales. Recomendado 100%"</p>
+                    <p><strong>- Juan García</strong></p>
+                </div>
+                <div class="tarjeta-servicio">
+                    <p>⭐⭐⭐⭐⭐</p>
+                    <p>"La mejor clínica de la ciudad. Volvería mil veces"</p>
+                    <p><strong>- María López</strong></p>
+                </div>
+                <div class="tarjeta-servicio">
+                    <p>⭐⭐⭐⭐⭐</p>
+                    <p>"Profesionales competentes y trato humano. Muchas gracias"</p>
+                    <p><strong>- Pedro Rodríguez</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer"><!-- Copiar de index.html --></footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- 6. AGREGAR GALERÍA DE MÉDICOS (Para nueva página)                   -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+ESTRUCTURA PARA GALERÍA:
+
+<div class="grid-medicos">
+    <div class="tarjeta-medico">
+        <div class="foto-medico">👨‍⚕️</div>
+        <h3>Dr. Juan Pérez</h3>
+        <p class="especialidad">Medicina General</p>
+        <p class="cédula">Cédula Profesional: 123456</p>
+        <p>Experiencia en diagnóstico y tratamiento de enfermedades comunes.</p>
+    </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- 7. AGREGAR CITA EN LÍNEA (Widget)                                    -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+EN contacto.html, AGREGAR:
+
+<section class="citas-en-linea">
+    <div class="container">
+        <h2>Agendar Cita en Línea</h2>
+        <form id="formCitas">
+            <div class="grupo-formulario">
+                <label for="fecha">Fecha deseada *</label>
+                <input type="date" id="fecha" name="fecha" required>
+            </div>
+            <div class="grupo-formulario">
+                <label for="hora">Hora *</label>
+                <input type="time" id="hora" name="hora" required>
+            </div>
+            <div class="grupo-formulario">
+                <label for="medico">Selecciona Médico *</label>
+                <select id="medico" name="medico" required>
+                    <option value="">-- Selecciona un médico --</option>
+                    <option value="dr-juan">Dr. Juan Pérez</option>
+                    <option value="dra-maria">Dra. María García</option>
+                    <option value="dr-carlos">Dr. Carlos López</option>
+                </select>
+            </div>
+            <button type="submit" class="btn-principal">Confirmar Cita</button>
+        </form>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- 8. AGREGAR SECCIÓN DE NOTICIAS (Blog)                               -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+CREAR: blog.html
+
+<section class="blog">
+    <div class="container">
+        <h2>Blog de Salud</h2>
+        <div class="grid-blog">
+            <article class="post">
+                <h3>Consejos para una vida saludable</h3>
+                <p class="fecha">15 de Enero, 2026</p>
+                <p>Descubre los mejores hábitos para mantener tu salud en óptimas condiciones...</p>
+                <a href="#" class="enlace-servicio">Leer más →</a>
+            </article>
+            <article class="post">
+                <h3>Importancia del chequeo anual</h3>
+                <p class="fecha">10 de Enero, 2026</p>
+                <p>¿Por qué es importante hacerse un chequeo médico anual?...</p>
+                <a href="#" class="enlace-servicio">Leer más →</a>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- 9. CAMBIAR JS - CONFIG                                              -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+EN js/script.js, LÍNEA ~10:
+
+CAMBIAR DE:
+const CONFIG = {
+    nombreClinica: 'Clínica Salud',
+    email: 'info@clinicasalud.com',
+    telefono: '+1 234 567 8900',
+    telefonoEmergencias: '+1 234 567 8911',
+    ciudad: 'Ciudad',
+    pais: 'País'
+};
+
+A:
+const CONFIG = {
+    nombreClinica: 'Mi Clínica', 
+    email: 'contacto@miclínica.com',
+    telefono: '+54 911 1234-5678',
+    telefonoEmergencias: '+54 911 9876-5432',
+    ciudad: 'Buenos Aires',
+    pais: 'Argentina'
+};
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- 10. AGREGAR NOTIFICACIÓN DE COOKIES                                  -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+ANTES DE </body> EN TODOS LOS HTML:
+
+<div id="cookie-banner" style="
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    z-index: 1000;
+">
+    <p>Utilizamos cookies para mejorar tu experiencia.</p>
+    <button onclick="cerrarCookies()" class="btn-principal">Aceptar</button>
+</div>
+
+<script>
+    function cerrarCookies() {
+        document.getElementById('cookie-banner').style.display = 'none';
+        localStorage.setItem('cookiesAceptadas', 'true');
+    }
+    
+    if (localStorage.getItem('cookiesAceptadas')) {
+        document.getElementById('cookie-banner').style.display = 'none';
+    }
+</script>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- 11. AGREGAR CHAT EN VIVO (Bot simple)                                -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+CREAR: chat.html O INTEGRAR EN contacto.html
+
+<div id="chat-widget" style="
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 300px;
+    height: 400px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 30px rgba(0,0,0,0.2);
+    z-index: 999;
+">
+    <div style="
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: white;
+        padding: 15px;
+        border-radius: 10px 10px 0 0;
+    ">
+        <h4>💬 Chat de Soporte</h4>
+    </div>
+    <div style="padding: 15px; height: 300px; overflow-y: auto;">
+        <p style="color: #666;">Hola, ¿cómo podemos ayudarte?</p>
+    </div>
+    <input type="text" placeholder="Escribe tu mensaje..." 
+           style="width: 90%; padding: 10px; border: 1px solid #ddd;">
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- 12. INTEGRACIÓN CON GOOGLE ANALYTICS                                -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+ANTES DE </head> EN TODOS LOS HTML:
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXX');
+</script>
+
+Nota: Reemplaza G-XXXXXXX con tu ID de Google Analytics
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- 13. AGREGAR META TAGS PARA SEO                                       -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+EN <head> DE CADA PÁGINA:
+
+<meta name="description" content="Descripción breve de tu clínica">
+<meta name="keywords" content="médico, clínica, salud, consultorio">
+<meta name="author" content="Mi Clínica">
+<meta property="og:title" content="Mi Clínica">
+<meta property="og:description" content="Descripción">
+<meta property="og:image" content="url-imagen">
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- 14. ICONOS FONT AWESOME (Alternativa a emojis)                       -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+EN <head>:
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+EN HTML:
+<i class="fas fa-heartbeat"></i> Medicina
+<i class="fas fa-tooth"></i> Dentista  
+<i class="fas fa-eye"></i> Oftalmología
+<i class="fas fa-heart"></i> Cardiología
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+NOTAS IMPORTANTES:
+
+✅ Siempre haz BACKUP antes de cambios grandes
+✅ Guarda los archivos con Ctrl+S
+✅ Recarga la página con F5
+✅ Prueba en múltiples navegadores
+✅ Verifica en móvil con F12 → Ctrl+Shift+M
+✅ Usa Ctrl+H para buscar y reemplazar múltiples instancias
+
+═══════════════════════════════════════════════════════════════════════

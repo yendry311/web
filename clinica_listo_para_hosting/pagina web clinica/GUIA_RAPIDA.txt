@@ -1,0 +1,230 @@
+# 🚀 GUÍA RÁPIDA DE USO
+
+## Bienvenido a Clínica Salud - Página Web
+
+Aquí encontrarás las instrucciones más importantes para empezar.
+
+---
+
+## ⚡ Primeros Pasos (2 minutos)
+
+### 1. Abre la página
+- Haz doble clic en **`index.html`**
+- La página se abrirá en tu navegador
+
+### 2. Explora la estructura
+- **index.html** - Página principal
+- **sobre-nosotros.html** - Información de la clínica
+- **servicios.html** - Servicios y precios
+- **contacto.html** - Contacto y formulario
+
+### 3. Empieza a personalizar
+- Abre **`index.html`** con un editor de texto
+- Busca y reemplaza "Clínica Salud" por tu nombre
+
+---
+
+## 🎯 Cambios Más Importantes
+
+### ¿Quieres cambiar el nombre?
+```
+Busca: Clínica Salud
+Reemplaza por: Tu nombre de clínica
+
+En todos los archivos .html
+```
+
+### ¿Quieres cambiar el teléfono?
+```
+Busca: +1 234 567 8900
+Reemplaza por: Tu teléfono
+```
+
+### ¿Quieres cambiar el email?
+```
+Busca: info@clinicasalud.com
+Reemplaza por: Tu email
+```
+
+### ¿Quieres cambiar la dirección?
+```
+Busca: Calle Principal 123
+Reemplaza por: Tu dirección
+```
+
+---
+
+## 🎨 Personalización Rápida de Colores
+
+### Opción 1: Editor Visual
+1. Abre `css/estilos.css` con cualquier editor
+2. En línea 7, busca: `.navbar`
+3. Cambia `background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);`
+
+### Opción 2: Buscar y Reemplazar
+- **Morado/Azul (#667eea)** → Tu color
+- **Morado oscuro (#764ba2)** → Tu color
+- **Rojo (#ff6b6b)** → Tu color
+
+### Generador de Colores
+Usa: https://colorhexa.com/
+
+---
+
+## 📄 Cambiar Contenido Específico
+
+### Cambiar servicios en la página principal
+1. Abre `index.html`
+2. Busca `<div class="tarjeta-servicio">`
+3. Modifica el emoji (💊), título (h3) y descripción (p)
+
+### Cambiar servicios completos
+1. Abre `servicios.html`
+2. Busca `<div class="servicio-detalle">`
+3. Modifica lo que necesites
+
+### Cambiar planes de precios
+1. Abre `servicios.html`
+2. Busca `<div class="plan">`
+3. Modifica nombre, precio y beneficios
+
+### Cambiar información sobre nosotros
+1. Abre `sobre-nosotros.html`
+2. Modifica los párrafos directamente
+3. Guarda el archivo
+
+---
+
+## 🔧 Herramientas que Necesitas
+
+### Editor de Texto (Gratuito)
+- **VS Code** - https://code.visualstudio.com/
+- **Notepad++** - https://notepad-plus-plus.org/
+- **Sublime Text** - https://www.sublimetext.com/
+
+### Navegador (para ver cambios)
+- Chrome, Firefox, Safari, Edge
+
+---
+
+## 🖼️ Cambiar Emojis
+
+Todos los iconos son emojis. Para cambiarlos:
+
+```html
+💊 → Medicina
+🦷 → Dentista
+👀 → Oftalmología
+🫀 → Cardiología
+🏥 → Hospital
+💪 → Fitness
+```
+
+Busca más en: https://emojipedia.org/
+
+---
+
+## 📱 Verificar en Móvil
+
+1. Abre en tu teléfono o tablet
+2. La página se adapta automáticamente
+3. Prueba todos los botones
+
+---
+
+## ✅ Checklist Final
+
+Antes de publicar, verifica:
+
+- [ ] Cambié el nombre de la clínica
+- [ ] Actualicé teléfono y email
+- [ ] Cambié la dirección
+- [ ] Los servicios reflejan los míos
+- [ ] Los precios son correctos
+- [ ] Los horarios son correctos
+- [ ] Los colores me gustan
+- [ ] Funciona en móvil
+- [ ] Los enlaces funcionan
+- [ ] El formulario funciona
+
+---
+
+## 🚀 Publicar Online (Gratis)
+
+### Opción 1: GitHub Pages (Recomendado)
+1. Crea cuenta en GitHub.com
+2. Crea un nuevo repositorio
+3. Sube tus archivos
+4. Activa GitHub Pages en Settings
+5. ¡Listo! Tu sitio estará en: `tuusuario.github.io/pagina-clinica`
+
+### Opción 2: Netlify
+1. Ve a Netlify.com
+2. Arrastro y suelto tu carpeta
+3. ¡Listo! Te da un link público
+
+### Opción 3: Vercel
+1. Ve a Vercel.com
+2. Conecta tu GitHub
+3. Elige tu repositorio
+4. Automático y gratis
+
+---
+
+## 🎓 Aprender Más
+
+### HTML (Estructura)
+- Modificar títulos, párrafos, enlaces
+- Cambiar el orden de elementos
+
+### CSS (Diseño)
+- Cambiar colores, tamaños, espaciado
+- Hacer cambios visuales
+
+### JavaScript (Funcionalidad)
+- Formularios interactivos
+- Validaciones
+
+---
+
+## 📞 Problemas Comunes
+
+### "Los cambios no aparecen"
+1. Guarda el archivo (Ctrl+S)
+2. Recarga la página (F5 o Ctrl+R)
+3. Limpia caché (Ctrl+Shift+Supr)
+
+### "Se ve mal en móvil"
+- Usa navegador en modo responsive (F12)
+- Prueba en teléfono real
+
+### "El formulario no funciona"
+- El formulario está funcional localmente
+- Para enviar emails, necesitas un backend (Formspree, EmailJS)
+
+### "Los emojis no aparecen"
+- Algunos navegadores antiguos no soportan emojis
+- Reemplaza con iconos HTML o Font Awesome
+
+---
+
+## 💡 Tips y Trucos
+
+1. **Ctrl+H** - Buscar y reemplazar en todo el archivo
+2. **Ctrl+F** - Buscar un texto
+3. **F12** - Inspector de elementos
+4. **Smartphone Preview** - F12 → Ctrl+Shift+M
+
+---
+
+## 📞 Soporte Rápido
+
+Documentación completa: Ver `README.md`
+Personalización avanzada: Ver `css/variables.css`
+
+---
+
+**¡Tu clínica tiene todo lo que necesita!**
+
+Ahora solo personaliza y ¡lanza al mundo! 🚀
+

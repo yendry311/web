@@ -1,0 +1,208 @@
+/* 
+   ARCHIVO DE CONFIGURACIÓN - PERSONALIZA AQUÍ
+   
+   Este archivo contiene las variables principales que puedes cambiar
+   para personalizar toda la página sin tocar otros archivos.
+*/
+
+:root {
+    /* ========== COLORES ========== */
+    
+    /* Color primario (botones, enlaces, bordes) */
+    --color-primario: #667eea;
+    
+    /* Color secundario (gradientes, hover) */
+    --color-secundario: #764ba2;
+    
+    /* Color de acción (botones de acción) */
+    --color-accion: #ff6b6b;
+    
+    /* Color hover de acción */
+    --color-accion-hover: #ff5252;
+    
+    /* Colores de texto */
+    --color-texto: #333;
+    --color-texto-secundario: #666;
+    --color-texto-claro: #bbb;
+    
+    /* Colores de fondo */
+    --color-fondo: #f4f4f4;
+    --color-fondo-claro: #f9f9f9;
+    --color-fondo-blanco: #ffffff;
+    
+    /* Color del footer */
+    --color-footer: #2c3e50;
+    
+    /* ========== TIPOGRAFÍA ========== */
+    
+    /* Familia de fuentes */
+    --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    /* Tamaños de fuente */
+    --tamano-h1: 2.8rem;
+    --tamano-h2: 2.5rem;
+    --tamano-h3: 1.5rem;
+    --tamano-h4: 1.2rem;
+    --tamano-parrafo: 1rem;
+    --tamano-parrafo-pequeno: 0.95rem;
+    
+    /* ========== ESPACIADO ========== */
+    
+    /* Espaciado de secciones */
+    --espaciado-seccion: 80px;
+    --espaciado-seccion-pequeno: 60px;
+    
+    /* Padding */
+    --padding-seccion: 30px;
+    --padding-tarjeta: 30px;
+    
+    /* ========== BORDES Y SOMBRAS ========== */
+    
+    /* Radio de bordes */
+    --radio-borde: 8px;
+    --radio-borde-grande: 10px;
+    --radio-boton: 25px;
+    
+    /* Sombras */
+    --sombra-ligera: 0 2px 10px rgba(0,0,0,0.08);
+    --sombra-media: 0 4px 15px rgba(0,0,0,0.1);
+    --sombra-fuerte: 0 8px 25px rgba(0,0,0,0.15);
+    
+    /* ========== TRANSICIONES ========== */
+    
+    --transicion-rapida: 0.3s;
+    --transicion-media: 0.6s;
+    --transicion-lenta: 1s;
+}
+
+/* ========== EJEMPLOS DE PERSONALIZACIÓN ========== */
+
+/*
+   PASO 1: CAMBIAR COLORES PRINCIPALES
+   
+   Ejemplo: Quieres usar colores verdes
+   Reemplaza:
+   --color-primario: #667eea;        →    --color-primario: #27ae60;
+   --color-secundario: #764ba2;      →    --color-secundario: #229954;
+   --color-accion: #ff6b6b;          →    --color-accion: #16a085;
+*/
+
+/*
+   PASO 2: CAMBIAR FUENTES
+   
+   Puedes usar cualquier fuente de Google Fonts.
+   Primero agrega en el <head> de HTML:
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+   
+   Luego cambia:
+   --fuente-principal: 'Poppins', sans-serif;
+*/
+
+/*
+   PASO 3: CAMBIAR TAMAÑOS
+   
+   Si quieres más pequeño:
+   --tamano-h1: 2.2rem;
+   --tamano-h2: 1.8rem;
+   
+   Si quieres más grande:
+   --tamano-h1: 3.5rem;
+   --tamano-h2: 3rem;
+*/
+
+/*
+   PASO 4: CAMBIAR ESPACIADO
+   
+   Más compacto:
+   --espaciado-seccion: 50px;
+   
+   Más espaciado:
+   --espaciado-seccion: 120px;
+*/
+
+/* ========== VARIABLES PARA DIFERENTES TEMAS ========== */
+
+/* Tema Claro (por defecto) */
+:root[data-tema="claro"] {
+    --color-primario: #667eea;
+    --color-secundario: #764ba2;
+    --color-accion: #ff6b6b;
+}
+
+/* Tema Oscuro (futuro) */
+:root[data-tema="oscuro"] {
+    --color-primario: #7c3aed;
+    --color-secundario: #8b5cf6;
+    --color-accion: #ff6b6b;
+    --color-texto: #f0f0f0;
+    --color-texto-secundario: #d0d0d0;
+    --color-fondo: #1a1a1a;
+    --color-fondo-blanco: #2d2d2d;
+}
+
+/* ========== INFORMACIÓN DE LA CLÍNICA (Reemplaza esto) ========== */
+
+:root {
+    /* Nombre de la clínica */
+    --nombre-clinica: "Clínica Salud";
+    
+    /* Ubicación */
+    --clinica-ciudad: "Ciudad";
+    --clinica-pais: "País";
+    
+    /* Teléfono */
+    --clinica-telefono: "+1 234 567 8900";
+    --clinica-telefono-emergencias: "+1 234 567 8911";
+    
+    /* Email */
+    --clinica-email: "info@clinicasalud.com";
+    --clinica-email-citas: "citas@clinicasalud.com";
+    
+    /* Horarios */
+    --horario-lunes-viernes: "8:00 AM - 6:00 PM";
+    --horario-sabado: "8:00 AM - 2:00 PM";
+    
+    /* Año de fundación */
+    --año-fundacion: 2011;
+}
+
+/* ========== PUNTOS DE CORTE RESPONSIVOS ========== */
+
+/* Mobile - Teléfonos pequeños */
+@media (max-width: 480px) {
+    :root {
+        --tamano-h1: 1.5rem;
+        --tamano-h2: 1.3rem;
+        --espaciado-seccion: 40px;
+    }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    :root {
+        --tamano-h1: 2rem;
+        --tamano-h2: 1.8rem;
+        --espaciado-seccion: 60px;
+    }
+}
+
+/* Desktop */
+@media (min-width: 1200px) {
+    :root {
+        --espaciado-seccion: 100px;
+    }
+}
+
+/* ========== CÓMO USAR ESTAS VARIABLES ========== */
+
+/* En CSS, simplemente usa var(--nombre-variable):
+
+   .tarjeta-servicio {
+       background-color: var(--color-fondo-blanco);
+       color: var(--color-texto);
+       border-top: 4px solid var(--color-primario);
+       border-radius: var(--radio-borde-grande);
+       box-shadow: var(--sombra-media);
+       transition: all var(--transicion-rapida);
+   }
+*/
